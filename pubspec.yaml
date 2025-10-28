@@ -1,0 +1,38 @@
+name: carrentalbookingapp
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  cupertino_icons: ^1.0.8
+
+  # <-- ADD THESE TWO
+  flutter_credit_card: ^4.0.1      # PaymentScreen
+  google_fonts: ^6.2.1            # SplashScreen
+  
+  # <-- FIXED: Use stable version for AR
+  arcore_flutter_plugin: ^0.1.0   # AR (Android only)
+  vector_math: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/camry.jpeg
+    - assets/images/civic.jpeg
+    - assets/images/mustang.jpeg
+    - assets/images/car1.jpeg
+    - assets/images/car2.jpeg
+    - assets/images/car3.jpeg
